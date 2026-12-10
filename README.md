@@ -76,7 +76,21 @@
 
 ---
 
-### Linux Environment
+### GitHub & LeetCode Stats
 
-```text
-OS: Arch Linux  |  WM: Hyprland  |  Terminal: Kitty  |  Shell: zsh / fish  |  Editor: VS Code
+<div align="center">
+  <a href="https://github.com/ngtuananh1909">
+    <img src="https://streak-stats.demolab.com?user=ngtuananh1909&theme=dark&hide_border=true&border_radius=5" height="175" alt="GitHub Streak" />
+  </a>
+  <a href="https://leetcode.com/u/nta1909k7/" target="_blank">
+    <img src="https://leetcard.jacoblin.cool/nta1909k7?theme=dark&font=JetBrains%20Mono" height="175" alt="LeetCode Stats" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://github.com/ngtuananh1909">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ngtuananh1909&theme=github-compact&hide_border=true" width="95%" alt="GitHub Activity Graph" />
+  </a>
+</div>
