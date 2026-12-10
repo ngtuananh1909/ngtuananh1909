@@ -29,7 +29,7 @@
     </td>
     <td width="30%" align="center" valign="middle">
       <div align="center">
-        <div class="tenor-gif-embed" data-postid="20110294" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/archpepe-gif-20110294">Archpepe GIF</a>from <a href="https://tenor.com/search/archpepe-gifs">Archpepe GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+        <img height="150" src="[DÁN_LINK_GIF_TRỰC_TIẾP_VÀO_ĐÂY](https://tenor.com/view/archpepe-gif-20110294)" alt="Arch Pepe" /><br/>
         <sub><em>I use Arch btw :D</em></sub>
       </div>
     </td>
