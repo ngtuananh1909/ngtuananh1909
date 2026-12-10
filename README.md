@@ -29,7 +29,7 @@
     </td>
     <td width="30%" align="center" valign="middle">
       <div align="center">
-        <img height="130" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/archlinux/archlinux-original.svg" alt="Arch Linux" /><br/>
+        <div class="tenor-gif-embed" data-postid="20110294" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/archpepe-gif-20110294">Archpepe GIF</a>from <a href="https://tenor.com/search/archpepe-gifs">Archpepe GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
         <sub><em>I use Arch btw :D</em></sub>
       </div>
     </td>
