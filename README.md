@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hi there! I'm Nguyen Tuan Anh</h1>
+  <h1>Hi there! I'm Nguyen Tuan Anh (Billy)</h1>
   <p>Software Engineering Student @ Ton Duc Thang University</p>
   <a href="https://www.linkedin.com/in/billytuanh/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" />
@@ -29,7 +29,6 @@
     </td>
     <td width="30%" align="center" valign="middle">
       <div align="center">
-        <!-- Có thể thay link SVG này bằng link GIF coding/Linux bạn thích từ Tenor hoặc Giphy -->
         <img height="130" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/archlinux/archlinux-original.svg" alt="Arch Linux" /><br/>
         <sub><em>I use Arch btw :D</em></sub>
       </div>
@@ -61,9 +60,11 @@
 
 ### Featured Projects
 
-- **[my-waybar](https://github.com/ngtuananh1909/my-waybar)** — Minimal, terminal-inspired Waybar setup for Hyprland/Sway with custom system, network, and power modules (`HTML`, `CSS`, `Linux`, `Hyprland`).
-- **[Vibecode_ZooTeam](https://github.com/ngtuananh1909/Vibecode_ZooTeam)** — Collaborative platform for competitive programmers and small engineering teams to track progress and share solutions (`Next.js`, `React`).
-- **[tool-check-tkb](https://github.com/ngtuananh1909/tool-check-tkb)** — Automation tool that fetches university timetables and syncs them directly to Google Calendar (`Python`, `API`).
+- **[Vibe-Quest-Rpg](https://github.com/ngtuananh1909/Vibe-Quest-Rpg)** — Gamified AI/RAG learning web app turning study tasks into RPG quests (`Next.js`, `Tailwind CSS`, `Supabase`, `Gemini AI`).
+- **[tool-check-tkb](https://github.com/ngtuananh1909/tool-check-tkb)** — Automated timetable crawler and notification bot for TDTU students (`Python`, `Automation`, `API`).
+- **[SWT-HRM](https://github.com/SWT-HRM)** — Human Resource Management system developed for software engineering coursework & team workflow.
+- **[NCKH-Ethostech](https://github.com/NCKH-Ethostech)** — Student scientific research (NCKH) project focused on smart web/tech solutions.
+- **[SWT-LPI](https://github.com/SWT-LPI)** — Collaborative software engineering project under the SWT-LPI organization.
 
 ---
 
