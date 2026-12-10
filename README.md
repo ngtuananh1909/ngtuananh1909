@@ -15,7 +15,6 @@
 ---
 
 ### About Me
-
 <table width="100%">
   <tr>
     <td width="70%" valign="top">
@@ -29,7 +28,7 @@
     </td>
     <td width="30%" align="center" valign="middle">
       <div align="center">
-        <img height="150" src="[DÁN_LINK_GIF_TRỰC_TIẾP_VÀO_ĐÂY](https://tenor.com/view/archpepe-gif-20110294)" alt="Arch Pepe" /><br/>
+        <img height="130" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/archlinux/archlinux-original.svg" alt="Arch Linux" /><br/>
         <sub><em>I use Arch btw :D</em></sub>
       </div>
     </td>
